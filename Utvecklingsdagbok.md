@@ -1,4 +1,4 @@
-26-01-18
+## 26-01-18
 
 ### Vad har du gjort idag?
 
@@ -14,7 +14,7 @@ Jag tyckte att det var svårt med photoshop.
 
 Börja med att sätta in bilden som header och fortsätta med resten av bodyn genom att sätta dit "knapp" funktionerna.
 
-19-01-18
+## 19-01-18
 
 ### Vad har du gjort idag?
 
