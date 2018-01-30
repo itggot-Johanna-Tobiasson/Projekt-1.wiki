@@ -1,3 +1,19 @@
+26-01-18
+
+### Vad har du gjort idag?
+
+* Jag har gjort min egen mall för att få bättre koll på hur min sida skall se ut. Sedan ritade jag ut gridsystemet.
+* Jag har photoshopat min bild till headern.
+* Jag har skapat bodyn.
+
+### Vad har du lärt dig/vad var svårt?
+
+Jag tyckte att det var svårt med photoshop.
+
+### Vad ska du göra nästa lektion?
+
+Börja med att sätta in bilden som header och fortsätta med resten av bodyn genom att sätta dit "knapp" funktionerna.
+
 19-01-18
 
 ### Vad har du gjort idag?
