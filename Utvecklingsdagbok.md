@@ -1,3 +1,19 @@
+## 02-02-18
+
+### Vad har du gjort idag?
+
+* Jag har lagt in bilden som header.
+* Sedan har jag även placerat ut alla menyer. 
+ 
+### Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig att vissa element har vissa förutsättningar som att menu har en margin.
+* Jag stötte på lite problem med att sidan skulle anpassas till min telefon men jag löste det.
+* Jag tyckte att det var svårt att komma ihåg småsaker.
+
+### Vad ska du göra nästa lektion?
+
+Jag ska göra menyn till länkar och lägga in loggan och andra bilder.
 ## 26-01-18
 
 ### Vad har du gjort idag?
