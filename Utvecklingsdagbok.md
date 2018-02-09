@@ -1,3 +1,18 @@
+## 09-02-18
+
+### Vad har du gjort idag?
+
+* Jag har gjort alla layouter för min sida. Alltså layouter för de sidor som ligger i menyn.
+* Jag har fixat länkarna till menyerna.
+
+### Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig ur man gör en dropdown.
+
+### Vad ska du göra nästa lektion?
+
+Jag skall sätta mina idéer till verkligheten och börja med att få klart huvudsidan.
+
 ## 02-02-18
 
 ### Vad har du gjort idag?
@@ -14,6 +29,7 @@
 ### Vad ska du göra nästa lektion?
 
 Jag ska göra menyn till länkar och lägga in loggan och andra bilder.
+
 ## 26-01-18
 
 ### Vad har du gjort idag?
