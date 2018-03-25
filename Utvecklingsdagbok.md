@@ -1,3 +1,34 @@
+## 22-03-18
+
+### Vad har du gjort idag?
+
+* Jag har fixat ihop det så att alla html filer är som erb
+* Försökte fixa lite med css men lyckades inte fixa det till scss 
+
+### Vad har du lärt dig/vad var svårt?
+
+* Jag tycker det är svårt med att förstå stasis och scss samt att använda dem i mitt projekt
+
+### Vad ska du göra vid nästa tillfälle?
+
+* Jag behöver fortfarande fixa med menyn och jag behöver fixa så att scss fungerar
+
+## 21-03-18
+
+### Vad har du gjort idag?
+
+* Jag har gjort en meny med javascript och fixat till den med färgerna.
+
+### Vad har du lärt dig/vad var svårt?
+
+* Jag har lärt mig hur enkelt det är att använda google när man inte förstår något som vid detta tillfälle javascript.
+
+### Vad ska du göra vid nästa tillfälle?
+
+* Jag skall göra min kod enklare för mig själv genom att göra html.erb filer och skapa en layout mall. 
+* Jag kommer att behöva fixa vad som händer när man öppnat menyn men gå tillbaka. Vissa färger stämmer inte. När menyn är ”ute” så flyttas bilderna så det kommer jag att behöva fråga om hjälp.
+
+
 ## 09-02-18
 
 ### Vad har du gjort idag?
