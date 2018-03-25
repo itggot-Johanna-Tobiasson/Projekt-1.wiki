@@ -1,3 +1,17 @@
+## 23-03-18
+
+### Vad har du gjort idag?
+
+Jag har fixat så att css-filerna är som scss och sorterat dem i en bättre ordning. Jag har även börjat fixa på förstasidan så att de ligger rätt i main.
+
+### Vad har du lärt dig/vad var svårt?
+
+Jag har lärt mig hur man fixar scss och jag tyckte det var svårt att få all information till att placeras rätt. Alla klasser i page1.html.erb under klassen "were" ville inte sammarbeta med mig.
+
+Vad ska du göra vid nästa tillfälle?
+
+Jag måste fixa så att meny delen ser snyggare ut än att det bara står meny. Jag kommer även behöva fixa resterande sidor samt fixa mediaquery.
+ 
 ## 22-03-18
 
 ### Vad har du gjort idag?
